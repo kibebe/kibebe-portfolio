@@ -17,6 +17,13 @@ function ProjectsPage() {
           demo="https://remisperfumes.com/"
         />
         <ProjectCard
+          title="Wilderness Safaris Sites"
+          description="Wilderness Bookings is a listings platform. We specialise in targeted safari destinations allowing properties and safari operators to display their products to targeted audience."
+          demo="https://maasaimara.com/"
+          git="https://github.com/kibebe"
+          live
+        />
+        <ProjectCard
           title="Task Tracker Dashboard"
           description="Collaborative task management system."
         />

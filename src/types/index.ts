@@ -21,4 +21,5 @@ export interface ProjectCardProps {
   description: string
   git?: string
   demo?: string
+  live?: boolean
 }

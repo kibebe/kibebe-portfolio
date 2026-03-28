@@ -7,6 +7,7 @@ export default function ProjectCard({
   description,
   git,
   demo,
+  live,
 }: ProjectCardProps) {
   return (
     <motion.div
@@ -16,9 +17,11 @@ export default function ProjectCard({
     >
       <h3 className="text-xl font-semibold mb-2">{title}</h3>
       <p className="text-gray-600 dark:text-gray-300">{description}</p>
-      <p className="text-gray-600 font-bold dark:text-gray-300">
-        In progress.....
-      </p>
+      {!live && (
+        <p className="text-gray-600 font-bold dark:text-gray-300">
+          In progress.....
+        </p>
+      )}
       {git && demo && (
         <div className="flex gap-3 mt-4">
           <a
