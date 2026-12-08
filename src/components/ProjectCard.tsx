@@ -1,6 +1,6 @@
-import { motion } from "framer-motion"
-import { ProjectCardProps } from "../types"
-import { Github } from "lucide-react"
+import { motion } from "framer-motion";
+import { ProjectCardProps } from "../types";
+import { Github } from "lucide-react";
 
 export default function ProjectCard({
   title,
@@ -8,6 +8,7 @@ export default function ProjectCard({
   git,
   demo,
   live,
+  featured,
 }: ProjectCardProps) {
   return (
     <motion.div
@@ -16,7 +17,11 @@ export default function ProjectCard({
       className="border bg-white dark:bg-gray-800 rounded-xl p-6 shadow-sm hover:shadow-md transition"
     >
       <h3 className="text-xl font-semibold mb-2">{title}</h3>
-      <p className="text-gray-600 dark:text-gray-300">{description}</p>
+      <p
+        className={`text-gray-600 dark:text-gray-300 ${featured ? "line-clamp-3" : ""}`}
+      >
+        {description}
+      </p>
       {!live && (
         <p className="text-gray-600 font-bold dark:text-gray-300">
           In progress.....
@@ -41,5 +46,5 @@ export default function ProjectCard({
         </div>
       )}
     </motion.div>
-  )
+  );
 }

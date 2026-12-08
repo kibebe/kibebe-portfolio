@@ -1,25 +1,34 @@
-import { createFileRoute, Link } from "@tanstack/react-router"
-import Section from "../components/Section"
-import ProjectCard from "../components/ProjectCard"
+import { createFileRoute, Link } from "@tanstack/react-router";
+import Section from "../components/Section";
+import ProjectCard from "../components/ProjectCard";
 
 export const Route = createFileRoute("/")({
   component: HomePage,
-})
+});
 
 function HomePage() {
   return (
     <>
       <Section id="about" title="About Me">
-        <p className="text-lg leading-relaxed">
-          I’m <strong>Ciira Kibebe</strong>, a Software Engineer specializing in
-          building scalable, cloud-native backend and frontend systems using
-          Spring Boot, Django, React, and TypeScript. I design and deploy
-          containerized applications on Google Cloud Platform (GCP) using Docker
-          and Kubernetes, with CI/CD automation through Bitbucket Pipelines. My
-          work spans RESTful APIs, event-driven systems, distributed
-          architectures, and modern web interfaces optimized for performance and
-          reliability.
-        </p>
+        <div className="grid items-center gap-8 md:grid-cols-[auto_1fr]">
+          <img
+            src="/assets/Kibebe-Samuel-Ciira.jpg"
+            alt="Ciira Kibebe"
+            className="mx-auto h-40 w-40 rounded-full object-cover shadow-lg ring-4 ring-blue-100 dark:ring-gray-700 md:mx-0 md:h-52 md:w-52"
+          />
+          <p className="text-lg leading-relaxed">
+            I’m <strong>Ciira Kibebe</strong>, a results-driven Senior
+            Full-Stack & Systems Engineer with 10+ years of experience
+            architecting and delivering high-performance web applications,
+            scalable distributed backends, and multi-tenant platforms across
+            travel, fintech, and agri-finance. Proven record in technical
+            product ownership, infrastructure automation (Terraform, Docker,
+            CI/CD), and modernizing front ends to drive organic search
+            visibility and conversion. Experienced in integrating LLMs/AI data
+            pipelines, implementing resilient microservices, and orchestrating
+            cloud infrastructure across DigitalOcean and GCP.
+          </p>
+        </div>
       </Section>
 
       <Section id="skills" title="Skills">
@@ -112,21 +121,28 @@ function HomePage() {
       <Section id="featured" title="Featured Projects">
         <div className="grid md:grid-cols-2 gap-6">
           <ProjectCard
-            title="SMEs Inventory Management System"
-            description="An intuitive system for small businesses to track and manage inventory."
-            git="https://github.com/lenniezelk/remysperfumes"
-            demo="https://remisperfumes.com/"
-          />
-          <ProjectCard
-            title="Wilderness Safaris Sites"
+            title="WildernessBookings Safaris Sites"
             description="Wilderness Bookings is a listings platform. We specialise in targeted safari destinations allowing properties and safari operators to display their products to targeted audience."
             demo="https://maasaimara.com/"
             git="https://github.com/kibebe"
             live
+            featured
           />
           <ProjectCard
-            title="API Explorer"
-            description="A sleek interface for testing and documenting APIs."
+            title="SokoMvumo Prediction Market"
+            description="Soko Mvumo is a decentralized prediction market platform built for East Africa—with a strong focus on Kenyan politics, current events, and real-world outcomes—where users buy and sell outcome shares.
+          It runs on the Stellar blockchain using Soroban smart contracts for settlements and low fees, and also supports local mobile money integrations like Safaricom's M-Pesa"
+            git="https://github.com/kibebe"
+            demo="https://sokomvumo.com/"
+            live
+            featured
+          />
+          <ProjectCard
+            title="Remi's Perfumes"
+            description="An intuitive system for small businesses to track and manage inventory."
+            git="https://github.com/lenniezelk/remysperfumes"
+            demo="https://remisperfumes.com/"
+            featured
           />
         </div>
         <Link
@@ -137,5 +153,5 @@ function HomePage() {
         </Link>
       </Section>
     </>
-  )
+  );
 }
