@@ -22,4 +22,5 @@ export interface ProjectCardProps {
   git?: string
   demo?: string
   live?: boolean
+  featured?: boolean
 }
